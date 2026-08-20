@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Business Docs"
+  short_description: "Trace Java APIs into business and VO Markdown docs"
+  default_prompt: "Use $java-business-docs to trace the requested Java API or method and produce detailed business-process Markdown, Mermaid flowcharts, model docs, and link audits."
